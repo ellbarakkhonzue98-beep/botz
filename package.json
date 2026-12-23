@@ -1,0 +1,21 @@
+{
+  "name": "botz",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@distube/ytdl-core": "^5.2.3",
+    "@whiskeysockets/baileys": "^7.2.4",
+    "axios": "^1.22.0",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "yt-dlp-exec": "^1.0.2",
+    "yt-search": "^2.13.1",
+    "ytdl-core": "^4.11.2"
+  }
+}
